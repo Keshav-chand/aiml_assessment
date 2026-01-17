@@ -1,0 +1,10 @@
+pypdf
+langchain
+langchain-community
+langchain-huggingface
+sentence-transformers
+faiss-cpu
+huggingface-hub
+streamlit
+python-dotenv
+groq
